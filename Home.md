@@ -17,13 +17,14 @@ KCN 是一个独立开发的 Android Minecraft Java 版启动器项目，目标�
 | Fabric Loader 安装 | ✅ |
 | Modrinth Mod / 光影下载 | ✅ |
 | OpenJDK 21 解压 | ✅ |
+| 实例列表与当前实例切换 | ✅ |
 | 下载队列与实时日志 | ✅ |
 | JVM / LWJGL 启动层 | 🚧 未完成 |
 | Forge / NeoForge / 登录 / 触控 | ⏳ 计划中 |
 
 ## 快速开始
 
-1. 从 [Releases](https://github.com/houshibo0101/KCN/releases) 下载 `KCN-core-0.1.2.apk`
+1. 从 [Releases](https://github.com/houshibo0101/KCN/releases) 下载 `KCN-core-0.1.3.apk`
 2. 在 Android 8.0+ 的 arm64 手机上安装
 3. 打开 KCN，选择版本并下载（首次会下载完整 assets）
 4. 在「Java」页解压内置 OpenJDK 21
