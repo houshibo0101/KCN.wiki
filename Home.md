@@ -24,7 +24,7 @@ KCN 是一个独立开发的 Android Minecraft Java 版启动器项目，目标�
 
 ## 快速开始
 
-1. 从 [Releases](https://github.com/houshibo0101/KCN/releases) 下载 `KCN-core-0.1.4.apk`
+1. 从 [Releases](https://github.com/houshibo0101/KCN/releases) 下载 `KCN-core-0.1.5.apk`
 2. 在 Android 8.0+ 的 arm64 手机上安装
 3. 打开 KCN，选择版本并下载（首次会下载完整 assets）
 4. 在「Java」页解压内置 OpenJDK 21

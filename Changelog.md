@@ -1,5 +1,10 @@
 # 更新日志
 
+## 0.1.5
+
+- 新增 JVM 冒烟测试：打包 JRE java 启动器并尝试执行 java -version
+- Java 页新增实验性测试按钮
+
 ## 0.1.4
 
 - 新增启动计划生成：classpath、mainClass、Java 路径与 JVM 参数
