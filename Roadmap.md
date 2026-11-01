@@ -15,6 +15,7 @@
 
 ## v0.2 启动层
 
+- [x] 启动计划（classpath / mainClass / JVM 参数）
 - [ ] JNI 创建 JavaVM
 - [ ] 组装 classpath / JVM 参数
 - [ ] LWJGL / OpenGL 渲染上下文
