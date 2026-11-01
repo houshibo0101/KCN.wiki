@@ -17,6 +17,7 @@
 
 - [x] 启动计划（classpath / mainClass / JVM 参数）
 - [x] JVM 冒烟测试（执行 java -version）
+- [x] arm64 / x86_64 双 ABI 运行时
 - [ ] JNI 创建 JavaVM
 - [ ] 组装 classpath / JVM 参数
 - [ ] LWJGL / OpenGL 渲染上下文

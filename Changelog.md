@@ -1,5 +1,10 @@
 # 更新日志
 
+## 0.1.6
+
+- 新增 x86_64 JRE 与 java 启动器资源
+- 按 ABI 自动选择 Java 运行时
+
 ## 0.1.5
 
 - 新增 JVM 冒烟测试：打包 JRE java 启动器并尝试执行 java -version
